@@ -1,0 +1,21 @@
+---
+tags:
+  - identidad
+  - libro/1-corintios
+numero: 32
+---
+
+# 32. Santificado en Cristo Jesús
+
+**Declaración:** En Cristo Jesús, yo soy **santificado en cristo jesús**.
+
+## Referencias bíblicas
+
+- [[1Co 1.2|1 Corintios 1:2]] — [[1 Corintios]]
+
+## Notas personales
+
+> _Escribe aquí tu reflexión sobre esta identidad._
+
+---
+Índice: [[¿Quién soy en Cristo Jesús?]]
