@@ -46,7 +46,7 @@ Si usas **Claude Code** en tu laptop, basta con pedirle: *"descomprime este zip 
   - **#87 "Nación santa. 1P 2:9a"** — el orden del versículo sugiere **1P 2:9c/d** (la hoja repite "a").
   - **#66** incluye "2Ts 2:3", que no habla de salvación por gracia; podría ser **2Ti 1:9**.
 - Las letras a/b/c (p. ej. Ro 1:7a y 1:7b) comparten una sola nota de versículo (Ro 1.7).
-- Cada nota de versículo tiene una sección **Texto** vacía para que pegues el pasaje en tu versión preferida (por derechos de autor no se incluye el texto bíblico de versiones modernas; si quieres, puede rellenarse con RVR1909/dominio público).
+- Cada nota de versículo tiene 5 secciones de texto (RVR1960, RVC, PDT, NVI, NBV) con enlace directo a BibleGateway para cada versión y un enlace de comparación en paralelo. El texto bíblico de estas versiones tiene derechos de autor, por lo que no se incluye: pégalo tú desde el enlace (la cita personal de versículos individuales está permitida por los editores).
 
 ## Estadísticas
 
